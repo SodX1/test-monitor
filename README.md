@@ -12,6 +12,6 @@
 
 ## Установка
 
-git clone https://github.com/USERNAME/test-monitor.git
-cd test-monitor
-sudo bash install.sh
+- git clone https://github.com/USERNAME/test-monitor.git
+- cd test-monitor
+- sudo bash install.sh
